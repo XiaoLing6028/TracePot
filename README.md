@@ -1,5 +1,4 @@
 # TracePot
-
 **What did this installer actually do?**
 
 TracePot is a Linux-first, open-source tool that runs a shell-script or tar-archive installer
@@ -11,9 +10,8 @@ desktop application (TracePot) built on the same C++20 core library.
 TracePot reports *observations*. It never declares an input safe: a quiet run only means nothing
 suspicious was observed in one time-limited, network-isolated execution.
 
-> **Status:** early MVP (version 0.1.0). Built and tested on Ubuntu 24.04 (GCC 13, Qt 6.4,
-> bubblewrap 0.9, strace 6.8). Fedora is a primary target platform, but this version has not yet
-> been built or tested on Fedora.
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/xiaoling6028/tracepot?utm_source=readme&utm_medium=badge)
+[![Architecture diagram of xiaoling6028/tracepot](https://gitdiagram.com/xiaoling6028/tracepot/diagram.png)](https://gitdiagram.com/xiaoling6028/tracepot?utm_source=readme&utm_medium=picture)
 
 ## Features
 
