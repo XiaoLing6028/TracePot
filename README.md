@@ -261,3 +261,7 @@ See [docs/security-model.md](docs/security-model.md) for the full discussion.
 ## License
 
 Apache License 2.0 — see [LICENSE](LICENSE).
+
+## Note
+
+PLEASE DONT RUN RATS IN HERE IT SHARES THE SAME KERNEL, use a isolated vm for rats. Tracepot is for quick checking.
